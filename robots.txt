@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lyaminetabti-ops.github.io/glow-me-up-site/sitemap.xml
