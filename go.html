@@ -1,31 +1,369 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0E0C0A">
+<meta name="apple-itunes-app" content="app-id=6846062007">
 <title>Télécharger Glow Me Up</title>
-<meta name="description" content="Ton plan discipline sur 90 jours. Réveil, habitudes & stop addictions.">
+<meta name="description" content="Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.">
 <meta property="og:title" content="Glow Me Up — Télécharger l'app">
-<meta property="og:description" content="Ton plan discipline sur 90 jours. Réveil, habitudes & stop addictions.">
+<meta property="og:description" content="Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.">
 <meta property="og:image" content="https://lyaminetabti-ops.github.io/glow-me-up-site/assets/og-glow-me-up.png">
 <meta property="og:url" content="https://lyaminetabti-ops.github.io/glow-me-up-site/go.html">
-<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lyaminetabti-ops.github.io/glow-me-up-site/go.html">
 <link rel="apple-touch-icon" href="assets/icon.png">
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var apps = [
+    { id: "messenger", re: /\bFB[\w_]+\/Messenger/i },
+    { id: "instagram", re: /\bInstagram\b/i },
+    { id: "facebook", re: /\bFBAN\/|\bFBAV\/|\bFB_IAB\//i },
+    { id: "tiktok", re: /musical_ly|\btrill_|AppName\/musical_ly|AppName\/ultralite|\bTikTok\b/i },
+    { id: "bytedance", re: /BytedanceWebview/i },
+    { id: "threads", re: /\bBarcelona\b/i },
+    { id: "snapchat", re: /Snapchat/i },
+    { id: "youtube", re: /\bYouTube\b|com\.google\.ios\.youtube|com\.google\.android\.youtube/i },
+    { id: "linkedin", re: /LinkedInApp/i },
+    { id: "x", re: /\bTwitter/i },
+    { id: "pinterest", re: /Pinterest/i },
+    { id: "reddit", re: /\bReddit\b/i }
+  ];
+  var app = null;
+  for (var i = 0; i < apps.length; i++) {
+    if (apps[i].re.test(ua)) { app = apps[i].id; break; }
+  }
+  var android = /Android/i.test(ua);
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var genericWebView = /;\s?wv\)/i.test(ua) || (ios && !/Safari\//i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua));
+  var inApp = !!app || genericWebView;
+  var root = document.documentElement;
+  if (android) root.classList.add("android");
+  if (ios) root.classList.add("ios");
+  if (inApp) root.classList.add("inapp");
+  if (app) root.setAttribute("data-app", app);
+  root.setAttribute("data-ready", "1");
+})();
+</script>
 <style>
-*{box-sizing:border-box;margin:0}html,body{height:100%}
-body{background:radial-gradient(circle at 50% 18%,#2a1d0c 0,#14110E 45%,#0E0C0A 100%);color:#F5EFE6;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter",Roboto,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100dvh;padding:24px 22px calc(18px + env(safe-area-inset-bottom));text-align:center}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{
+  background:radial-gradient(circle at 50% 18%,#2a1d0c 0,#14110E 45%,#0E0C0A 100%);
+  color:#F5EFE6;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter",Roboto,sans-serif;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:100dvh;
+  padding:24px 22px calc(18px + env(safe-area-inset-bottom));
+  text-align:center;
+}
+html.inapp body,html.android body{justify-content:flex-start;padding-top:14px}
 .icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px rgba(245,158,11,.35)}
+html.inapp .icon,html.android .icon{width:72px;height:72px;border-radius:18px;margin-top:8px}
 h1{font-size:34px;font-weight:800;letter-spacing:-.5px;margin-top:20px}
+html.inapp h1,html.android h1{font-size:28px;margin-top:12px}
 p.sub{color:#CDBFAE;font-size:17px;line-height:1.4;margin:10px auto 28px;max-width:320px}
-.cta{display:block;width:100%;max-width:360px;padding:20px;border-radius:18px;background:linear-gradient(180deg,#F59E0B,#D97706);color:#1A1206;font-size:19px;font-weight:800;text-decoration:none;box-shadow:0 8px 28px rgba(245,158,11,.4)}
-.cta:active{transform:scale(.98)}
+html.inapp p.sub,html.android p.sub{margin:8px auto 16px;font-size:15px}
+.cta,.copy{
+  display:block;width:100%;max-width:360px;padding:20px;border:0;border-radius:18px;
+  background:linear-gradient(180deg,#F59E0B,#D97706);color:#1A1206;
+  font-size:19px;font-weight:800;text-decoration:none;cursor:pointer;
+  box-shadow:0 8px 28px rgba(245,158,11,.4);font-family:inherit;
+}
+.cta:active,.copy:active{transform:scale(.98)}
 .gp{display:inline-block;margin-top:14px;padding:9px 16px;border-radius:999px;border:1px solid #3a3128;color:#8C8072;font-size:14px}
-.tip{color:#8C8072;font-size:12.5px;line-height:1.4;margin-top:26px;max-width:340px}
-footer{margin-top:14px;font-size:13px}footer a{color:#F59E0B;text-decoration:none;margin:0 8px}
-</style></head><body>
-<img class="icon" src="assets/icon.png" alt="Glow Me Up" width="112" height="112">
-<h1>Glow Me Up</h1>
-<p class="sub">Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.</p>
-<a class="cta" href="https://apps.apple.com/fr/app/id6846062007">Télécharger sur l'App Store</a>
-<span class="gp" aria-disabled="true">Bientôt sur Google Play</span>
-<p class="tip">Si la boutique ne s'ouvre pas dans TikTok, touche ⋯ en haut à droite puis « Ouvrir dans le navigateur ».</p>
-<footer><a href="./">Voir le site complet</a>·<a href="./confidentialite.html">Confidentialité</a></footer>
-</body></html>
+.tip{color:#CDBFAE;font-size:14px;line-height:1.45;margin-top:22px;max-width:340px}
+footer{margin-top:14px;font-size:13px}
+footer a{color:#F59E0B;text-decoration:none;margin:0 8px}
+
+.panel{display:none;width:100%;max-width:360px}
+html.inapp .safari-flow,html.android .safari-flow{display:none}
+html.inapp:not(.android) .inapp-ios,html.android .android-flow{display:block}
+
+.arrow-wrap{
+  width:100%;display:flex;flex-direction:column;align-items:flex-end;
+  margin:0 0 6px;padding-right:2px;
+}
+.arrow{
+  width:54px;height:54px;color:#F59E0B;
+  animation:bob 1.1s ease-in-out infinite;
+  filter:drop-shadow(0 0 10px rgba(245,158,11,.55));
+}
+@keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-7px)}}
+.arrow-label{
+  margin-top:2px;color:#F5C879;font-size:15px;font-weight:800;letter-spacing:.01em;
+}
+
+.card{
+  width:100%;margin:0 auto 14px;padding:16px 14px 14px;border-radius:18px;
+  background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.38);
+  text-align:left;
+}
+.card h2{font-size:18px;line-height:1.25;margin:0 0 8px;color:#F5EFE6;text-align:center}
+.card p.lead{color:#E8D7C0;font-size:15px;line-height:1.4;margin:0 0 12px;text-align:center}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ol.steps li{
+  display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;
+  color:#F5EFE6;font-size:15px;line-height:1.35;font-weight:600;
+}
+ol.steps .n{
+  width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#F59E0B;color:#1A1206;font-size:14px;font-weight:800;
+}
+ol.steps strong{display:block;margin-top:2px;color:#F5C879;font-weight:800;font-size:14px;white-space:nowrap}
+.menu-pill{
+  display:inline-block;padding:1px 8px;border-radius:8px;background:#2a2118;
+  border:1px solid #5a4630;font-weight:800;letter-spacing:.08em;
+}
+
+.copy{margin-top:4px}
+.copy.secondary{
+  margin-top:10px;background:transparent;color:#F5C879;
+  border:1px solid rgba(245,158,11,.45);box-shadow:none;font-size:16px;padding:14px;
+}
+.status{min-height:1.3em;margin-top:10px;color:#F5C879;font-size:14px;line-height:1.35}
+.urlbox{
+  display:none;margin-top:10px;padding:10px 12px;border-radius:12px;
+  background:#1a1612;border:1px solid #3a3128;color:#CDBFAE;
+  font-size:12px;word-break:break-all;text-align:left;
+}
+.android-card{
+  width:100%;margin:0 auto 16px;padding:16px;border-radius:18px;
+  background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.38);
+}
+.android-card h2{font-size:20px;margin:0 0 8px}
+.android-card p{color:#E8D7C0;font-size:15px;line-height:1.4}
+
+noscript .tip{display:block}
+html[data-ready] noscript .tip{display:none}
+</style>
+</head>
+<body>
+  <div class="safari-flow">
+    <img class="icon" src="assets/icon.png" alt="Glow Me Up" width="112" height="112">
+    <h1>Glow Me Up</h1>
+    <p class="sub">Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.</p>
+    <a class="cta" href="https://apps.apple.com/fr/app/id6846062007">Télécharger sur l'App Store</a>
+    <span class="gp" aria-disabled="true">Bientôt sur Google Play</span>
+    <noscript>
+      <p class="tip">Si tu es dans TikTok, Instagram ou une autre appli, touche ⋯ puis « Ouvrir dans le navigateur ». L'App Store s'ouvre ensuite dans Safari.</p>
+    </noscript>
+  </div>
+
+  <div class="panel inapp-ios" id="inapp-ios">
+    <div class="arrow-wrap" aria-hidden="true">
+      <svg class="arrow" viewBox="0 0 64 64" fill="none">
+        <path d="M14 50 L46 18" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M28 16 H48 V36" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="arrow-label" id="arrow-label">Touche ⋯ en haut à droite</div>
+    </div>
+    <img class="icon" src="assets/icon.png" alt="Glow Me Up" width="72" height="72">
+    <h1>Glow Me Up</h1>
+    <p class="sub">Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.</p>
+    <div class="card">
+      <h2 id="inapp-title">Cette appli bloque l'App Store</h2>
+      <p class="lead" id="inapp-lead">Sors d'ici en 2 touches, puis télécharge Glow Me Up dans Safari.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><span id="step-1">Touche <span class="menu-pill">⋯</span> en haut à droite</span></li>
+        <li><span class="n">2</span><span id="step-2">Choisis<strong>«&nbsp;Ouvrir dans le navigateur&nbsp;»</strong></span></li>
+        <li><span class="n">3</span><span>Dans Safari, appuie sur <strong>Télécharger sur l'App Store</strong></span></li>
+      </ol>
+    </div>
+    <button class="copy" type="button" id="copy-inapp">Copier le lien</button>
+    <button class="copy secondary" type="button" id="try-safari">Essayer d'ouvrir Safari</button>
+    <p class="status" id="status-inapp" role="status" aria-live="polite"></p>
+    <p class="urlbox" id="url-inapp"></p>
+    <span class="gp" aria-disabled="true">Bientôt sur Google Play</span>
+  </div>
+
+  <div class="panel android-flow" id="android-flow">
+    <img class="icon" src="assets/icon.png" alt="Glow Me Up" width="72" height="72">
+    <h1>Glow Me Up</h1>
+    <p class="sub">Ton plan discipline sur 90 jours. Réveil, habitudes &amp; stop addictions.</p>
+    <div class="android-card">
+      <h2>Disponible sur iPhone</h2>
+      <p>Glow Me Up n'est pas encore sur Android. La version Google Play arrive bientôt. En attendant, ouvre ce lien sur un iPhone pour télécharger l'app.</p>
+    </div>
+    <button class="copy" type="button" id="copy-android">Copier le lien</button>
+    <p class="status" id="status-android" role="status" aria-live="polite"></p>
+    <p class="urlbox" id="url-android"></p>
+    <span class="gp" aria-disabled="true">Bientôt sur Google Play</span>
+  </div>
+
+  <footer><a href="./">Voir le site complet</a>·<a href="./confidentialite.html">Confidentialité</a></footer>
+
+<script>
+(function () {
+  var PAGE_URL = "https://lyaminetabti-ops.github.io/glow-me-up-site/go.html";
+  var root = document.documentElement;
+  var app = root.getAttribute("data-app") || "";
+  var inApp = root.classList.contains("inapp");
+  var android = root.classList.contains("android");
+  var ios = root.classList.contains("ios");
+
+  var copyGuide = {
+    tiktok: {
+      title: "TikTok bloque l'App Store",
+      lead: "Le bouton de téléchargement ne marche pas ici. Sors de TikTok en 2 touches.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans le navigateur&nbsp;»</strong>"
+    },
+    instagram: {
+      title: "Instagram bloque l'App Store",
+      lead: "Sors d'Instagram en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans le navigateur externe&nbsp;»</strong>"
+    },
+    facebook: {
+      title: "Facebook bloque l'App Store",
+      lead: "Sors de Facebook en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans Safari&nbsp;»</strong>"
+    },
+    messenger: {
+      title: "Messenger bloque l'App Store",
+      lead: "Sors de Messenger en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span>",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans Safari&nbsp;»</strong>"
+    },
+    snapchat: {
+      title: "Snapchat bloque l'App Store",
+      lead: "Sors de Snapchat en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans Safari&nbsp;»</strong>"
+    },
+    youtube: {
+      title: "YouTube bloque l'App Store",
+      lead: "Sors de YouTube en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche Menu en haut à droite",
+      step1: "Touche <strong>Menu</strong> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans le navigateur externe&nbsp;»</strong>"
+    },
+    threads: {
+      title: "Threads bloque l'App Store",
+      lead: "Sors de Threads en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans le navigateur externe&nbsp;»</strong>"
+    }
+  };
+
+  function fillGuide() {
+    var g = copyGuide[app] || {
+      title: "Cette appli bloque l'App Store",
+      lead: "Sors d'ici en 2 touches, puis télécharge Glow Me Up dans Safari.",
+      arrow: "Touche ⋯ en haut à droite",
+      step1: "Touche <span class=\"menu-pill\">⋯</span> en haut à droite",
+      step2: "Choisis<strong>«&nbsp;Ouvrir dans le navigateur&nbsp;»</strong>"
+    };
+    var title = document.getElementById("inapp-title");
+    var lead = document.getElementById("inapp-lead");
+    var arrow = document.getElementById("arrow-label");
+    var step1 = document.getElementById("step-1");
+    var step2 = document.getElementById("step-2");
+    if (title) title.textContent = g.title;
+    if (lead) lead.textContent = g.lead;
+    if (arrow) arrow.textContent = g.arrow;
+    if (step1) step1.innerHTML = g.step1;
+    if (step2) step2.innerHTML = g.step2;
+  }
+
+  function showUrl(box, url) {
+    if (!box) return;
+    box.style.display = "block";
+    box.textContent = url;
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyLink(statusEl, urlEl) {
+    var done = function (ok) {
+      if (ok) {
+        statusEl.textContent = android
+          ? "Lien copié. Envoie-le sur un iPhone, ou colle-le dans Safari."
+          : "Lien copié. Ouvre Safari, colle le lien, puis télécharge l'app.";
+      } else {
+        statusEl.textContent = "Copie ce lien, puis colle-le dans Safari :";
+        showUrl(urlEl, PAGE_URL);
+      }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(PAGE_URL).then(function () { done(true); }).catch(function () {
+        done(fallbackCopy(PAGE_URL));
+      });
+    } else {
+      done(fallbackCopy(PAGE_URL));
+    }
+  }
+
+  function openScheme(url) {
+    try {
+      var frame = document.createElement("iframe");
+      frame.setAttribute("aria-hidden", "true");
+      frame.style.cssText = "position:absolute;width:0;height:0;border:0;visibility:hidden";
+      frame.src = url;
+      document.body.appendChild(frame);
+      window.setTimeout(function () {
+        if (frame.parentNode) frame.parentNode.removeChild(frame);
+      }, 1800);
+    } catch (e) {}
+  }
+
+  function trySafari(statusEl) {
+    var encoded = encodeURIComponent(PAGE_URL);
+    var safariUrl = PAGE_URL.replace(/^https:/i, "x-safari-https:");
+    statusEl.textContent = "Tentative d'ouverture de Safari…";
+    if (app === "instagram") openScheme("instagram://extbrowser/?url=" + encoded);
+    else if (app === "threads") openScheme("barcelona://extbrowser/?url=" + encoded);
+    else openScheme(safariUrl);
+    window.setTimeout(function () {
+      statusEl.textContent = "Si Safari ne s'est pas ouvert, touche ⋯ puis « Ouvrir dans le navigateur », ou copie le lien.";
+    }, 1400);
+  }
+
+  if (inApp && !android) fillGuide();
+
+  var copyInapp = document.getElementById("copy-inapp");
+  var copyAndroid = document.getElementById("copy-android");
+  var tryBtn = document.getElementById("try-safari");
+  if (copyInapp) {
+    copyInapp.addEventListener("click", function () {
+      copyLink(document.getElementById("status-inapp"), document.getElementById("url-inapp"));
+    });
+  }
+  if (copyAndroid) {
+    copyAndroid.addEventListener("click", function () {
+      copyLink(document.getElementById("status-android"), document.getElementById("url-android"));
+    });
+  }
+  if (tryBtn) {
+    tryBtn.addEventListener("click", function () {
+      trySafari(document.getElementById("status-inapp"));
+    });
+  }
+})();
+</script>
+</body>
+</html>
